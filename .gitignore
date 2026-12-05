@@ -1,0 +1,64 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# ---------- Jupyter ----------
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ---------- IDE ----------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ---------- OS ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- Data & Models ----------
+data/
+dataset/
+datasets/
+patches/
+masks/
+*.tif
+*.tiff
+*.geotiff
+*.npy
+*.npz
+*.h5
+*.keras
+*.hdf5
+*.ckpt
+*.pth
+*.pt
+checkpoints/
+models/
+runs/
+logs/
+*.csv.log
+
+# ---------- Outputs ----------
+outputs/
+predictions/
+superimposed/
+predicted_masks/
+*.mp4
+*.avi
+*.mov
+
+# ---------- Keep doc assets ----------
+!docs/images/
+!docs/images/*.png

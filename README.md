@@ -22,7 +22,7 @@
 
 This project provides a complete, reproducible pipeline for **automated semantic segmentation of land cover from very high-resolution (VHR) aerial imagery** and for the **generation of change-detection timelapses**. It uses a **U-Net segmentation model with a ResNet50 backbone** (transfer learning) to classify every pixel into one of five land cover classes: terrain, building, forest, water, and road. The pipeline is then extended with a **sliding-window inference strategy combined with test-time augmentation** to produce high-quality segmentation maps on arbitrarily large images, and finally assembles a **timelapse video** that highlights the most significant land cover changes over time.
 
-The pipeline is designed to handle large orthophotos (tens of thousands of pixels per side), to cope with the strongly imbalanced nature of real-world land cover datasets, and to produce outputs that are directly usable for visual .
+The pipeline is designed to handle large orthophotos (tens of thousands of pixels per side), to cope with the strongly imbalanced nature of real-world land cover datasets, and to produce outputs that are directly usable for visual change analysis.
 
 ---
 

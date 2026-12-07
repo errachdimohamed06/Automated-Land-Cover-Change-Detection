@@ -1,4 +1,4 @@
-# Automated Land Cover Change Detection from Aerial Imagery using U-Net + ResNet
+# Automated Land Cover Change Detection from Aerial Imagery using U-Net + ResNet50
 
 ![Python](https://img.shields.io/badge/python-blue)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow.x-orange)
